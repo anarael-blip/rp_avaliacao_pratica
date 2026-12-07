@@ -1,0 +1,17 @@
+
+header {
+    display: flex;
+    gap: 20px;
+    background-color: #102A43;
+    color: rgb(255, 255, 255);
+height: 80px;
+font-size: 22px;
+}
+
+ul
+{
+    display: flex;
+    gap: 24px;
+    justify-content: right;
+    font-size: 14px;
+}
