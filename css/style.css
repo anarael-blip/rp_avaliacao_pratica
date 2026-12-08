@@ -1,6 +1,4 @@
-* {
-
-}
+* {}
 
 
 header {
@@ -8,23 +6,22 @@ header {
     gap: 20px;
     background-color: #102A43;
     color: rgb(255, 255, 255);
-height: 80px;
-font-size: 22px;
+    height: 80px;
+    font-size: 22px;
 }
 
 
-ul
-{
+ul {
     display: flex;
     gap: 24px;
     font-size: 14px;
     color: #E2E8F0;
 }
 
-main{
+main {
 
-background-color: #163A5F;
- height: 350px;
+    background-color: #163A5F;
+    height: 350px;
 
 }
 
@@ -36,9 +33,9 @@ h2 {
 }
 
 h3 {
-color: rgb(255, 255, 255);
-font-size: 40px;
-max-width: 700px;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    max-width: 700px;
 }
 
 p {
@@ -57,18 +54,41 @@ button {
 
 #programacao {
 
-    background-color:   #F4F6F9;
+    background-color: #F4F6F9;
 }
 
 h4 {
-color: #102A43;
-height: 30px;
+    color: #102A43;
+    height: 30px;
 
 }
 
 #atividades {
 
-color: #475569;
-height: 15px;
+    color: #475569;
+    height: 15px;
 }
 
+#caixa {
+display: flex;
+    flex-direction: column;
+    width: 31rem;
+    border: 1px solid black;
+    
+
+}
+
+#card{
+
+    color: #102A43;
+display: flex;
+flex-direction: column;
+
+}
+
+
+#cards {
+    display: flex;
+    gap: 215px;
+    
+}
