@@ -1,3 +1,7 @@
+* {
+
+}
+
 
 header {
     display: flex;
@@ -19,7 +23,7 @@ ul
 main{
 
 background-color: #163A5F;
- min-height: 350px;
+ height: 350px;
 
 }
 
@@ -34,10 +38,19 @@ h2 {
 h3 {
 color: rgb(255, 255, 255);
 font-size: 40px;
-
+max-width: 700px;
 }
 
 p {
     color: #E2E8F0;
     font-size: 16px;
+    max-width: 700px;
+}
+
+button {
+    background-color: #F5A623;
+    color: #102A43;
+    font-size: 15px;
+    border: #F5A623;
+    border-radius: 6px;
 }
